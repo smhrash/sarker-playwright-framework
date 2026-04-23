@@ -4,9 +4,9 @@
     "value": "standard_user",
     "domain": "www.saucedemo.com",
     "path": "/",
-    "expires": 1776186293,
+    "expires": 1776959253,
     "httpOnly": false,
     "secure": false,
-    "sameSite": "None"
+    "sameSite": "Lax"
   }
 ]

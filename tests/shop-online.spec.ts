@@ -1,9 +1,9 @@
 import { expect, test } from '@playwright/test';
-import { LoginPage } from '../pages/LoginPage.js';
-import { InventoryPage } from '../pages/InventoryPage.js';
-import { CartPage } from '../pages/CartPage.js';
-import { CheckoutPage } from '../pages/CheckoutPage.js';
-import { ensureLoggedIn } from './auth.js';
+import { LoginPage } from '../pages/LoginPage';
+import { InventoryPage } from '../pages/InventoryPage';
+import { CartPage } from '../pages/CartPage';
+import { CheckoutPage } from '../pages/CheckoutPage';
+import { ensureLoggedIn } from './auth';
 
 test('completes checkout for selected items', async ({ page }) => {
   const loginPage = new LoginPage(page);
